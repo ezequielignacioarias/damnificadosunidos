@@ -12,7 +12,7 @@ export async function GET() {
   }
 
   const supabase = createClient(url, key)
-  const { error } = await supabase.from('casos').select('id', { head: true, count: 'exact' }).limit(1)
+  const { error } = await supabase.from('registros').select('id', { head: true, count: 'exact' }).limit(1)
 
   if (error) {
     return NextResponse.json({ ok: false, error: error.message }, { status: 500 })
