@@ -19,10 +19,8 @@ const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 const LOCALIDADES_MAP: Record<string, string[]> = {
   Ybarlucea: ['Campo Madero 1', 'Campo Madero 2', 'El Naranjo 1', 'El Naranjo 2', 'Foresta', 'Vitta Norte'],
   Soldini: ['Orígenes'],
-  Piñero: ['Los Muchachos'],
-  'Pueblo Esther': ['Comunidad Evolutiva', 'Tierra de Autores'],
+  'Pueblo Esther': ['Comunidad Evolutiva'],
   Zavalla: ['Comunidad Evolutiva'],
-  Alvear: ['Eco Pueblo'],
   Roldán: ['Clos del Este'],
   'General Lagos': ['Vitta', 'Vitta Río', 'Vitta Urbano'],
   Otra: [],
@@ -36,7 +34,7 @@ const celularValido = (valor: string): boolean => {
   return numero.length <= 25 && /^\+?[\d\s().-]+$/.test(numero) && digitos.length >= 8 && digitos.length <= 15;
 };
 
-const TIPOS_BIEN = ['Lote urbano', 'Lote comercial', 'Lote mixto', 'Local o negocio'];
+const TIPOS_BIEN = ['Lote urbano', 'Lote comercial', 'Lote mixto'];
 const TIPOS_INSTRUMENTO = [
   'Boleto de compraventa',
   'Contrato de adhesión / Fideicomiso',

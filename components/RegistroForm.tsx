@@ -195,9 +195,9 @@ export default function RegistroForm({
             </div>
 
             <div>
-              <label className={labelClass}>
-                ¿Cuántos familiares están afectados? (opcional)
-              </label>
+            <label className={labelClass}>
+  ¿Familiares afectados <strong className="font-semibold text-slate-100">además de vos</strong>? (opcional)
+</label>
 
               <div className="grid grid-cols-5 gap-2">
                 {[1, 2, 3, 4, 5].map((num) => (
@@ -507,7 +507,7 @@ export default function RegistroForm({
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2 border-t border-slate-800/60">
                 <div>
                   <label className={labelClass}>
-                    Año de compra o firma
+                    Año de compra o firma (opcional)
                   </label>
                   <select
                     value={unid.anioCompra}
@@ -520,6 +520,9 @@ export default function RegistroForm({
                     }
                     className={inputClass}
                   >
+                    <option value="" disabled>
+                      Seleccionar
+                    </option>
                     <option value="">No especificar</option>
                     {ANIOS_COMPRA.map((anio) => (
                       <option key={anio} value={anio}>
@@ -531,7 +534,7 @@ export default function RegistroForm({
 
                 <div>
                   <label className={labelClass}>
-                    Tipo de lote
+                    Tipo de lote (opcional)
                   </label>
                   <select
                     value={unid.tipoBien}
@@ -544,6 +547,9 @@ export default function RegistroForm({
                     }
                     className={inputClass}
                   >
+                    <option value="" disabled>
+                      Seleccionar
+                    </option>
                     <option value="">No especificar</option>
                     {TIPOS_BIEN.map((tipo) => (
                       <option key={tipo} value={tipo}>
@@ -555,7 +561,7 @@ export default function RegistroForm({
 
                 <div>
                   <label className={labelClass}>
-                    Tipo de contrato
+                    Tipo de contrato (opcional)
                   </label>
                   <select
                     value={unid.tipoInstrumento}
@@ -568,6 +574,9 @@ export default function RegistroForm({
                     }
                     className={inputClass}
                   >
+                    <option value="" disabled>
+                      Seleccionar
+                    </option>
                     <option value="">No especificar</option>
                     {TIPOS_INSTRUMENTO.map((inst) => (
                       <option key={inst} value={inst}>
@@ -585,7 +594,7 @@ export default function RegistroForm({
                       Información financiera (opcional)
                     </h4>
                     <p className="text-[10px] text-slate-500 mt-1">
-                      Forma de pago y estado del pago.
+                      Forma de pago y estado actual.
                     </p>
                   </div>
                   <span className="text-sky-400 text-sm transition-transform group-open:rotate-180">
@@ -609,6 +618,9 @@ export default function RegistroForm({
                       }
                       className={inputClass}
                     >
+                      <option value="" disabled>
+                        Seleccionar
+                      </option>
                       <option value="">No especificar</option>
                       {FORMAS_PAGO.map((pago) => (
                         <option key={pago} value={pago}>
@@ -637,6 +649,9 @@ export default function RegistroForm({
                       }
                       className={`${inputClass} disabled:opacity-50 disabled:cursor-not-allowed`}
                     >
+                      <option value="" disabled>
+                        Seleccionar
+                      </option>
                       <option value="">No especificar</option>
                       {ESTADOS_PAGO.map((estado) => (
                         <option key={estado} value={estado}>
