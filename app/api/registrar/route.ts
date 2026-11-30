@@ -89,7 +89,7 @@ const RowSchema = z
     lote: identificadorLote,
     manzana: identificadorManzana,
     problema: z.enum(PROBLEMAS),
-    tipo_bien: z.union([z.enum(TIPOS_BIEN), z.literal('')]).optional().default(''),
+    tipo_lote: z.union([z.enum(TIPOS_BIEN), z.literal('')]).optional().default(''),
     tipo_contrato: z.union([z.enum(TIPOS_CONTRATO), z.literal('')]).optional().default(''),
     anio_compra: z.union([z.enum(ANIOS), z.literal('')]).optional().default(''),
     forma_pago: z.union([z.enum(FORMAS_PAGO), z.literal('')]).optional().default(''),

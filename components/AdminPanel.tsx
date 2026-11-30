@@ -80,7 +80,7 @@ export default function AdminPanel({
               <th className="p-3 w-24">Lote</th>
               <th className="p-3 w-24">Manzana</th>
               <th className="p-3 w-40">Problema</th>
-              <th className="p-3 w-32">Tipo de bien</th>
+              <th className="p-3 w-32">Tipo de lote</th>
               <th className="p-3 w-40">Tipo de contrato</th>
               <th className="p-3 w-24">Año compra</th>
               <th className="p-3 w-36">Forma de pago</th>

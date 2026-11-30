@@ -520,7 +520,7 @@ export default function Home() {
 
     const encabezados = [
       'Nombre', 'Personas en familia', 'Celular', 'Localidad', 'Desarrollo', 'Lote', 'Manzana',
-      'Tipo de Bien', 'Tipo de Contrato', 'Problema', 'Año de Compra', 'Forma de Pago', 'Estado del Pago', 'Entidad', 'Intermediario', 'Fecha'
+      'Tipo de Lote', 'Tipo de Contrato', 'Problema', 'Año de Compra', 'Forma de Pago', 'Estado del Pago', 'Entidad', 'Intermediario', 'Fecha'
     ];
 
     const celda = (valor: unknown) => {

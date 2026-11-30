@@ -531,7 +531,7 @@ export default function RegistroForm({
 
                 <div>
                   <label className={labelClass}>
-                    Tipo de bien
+                    Tipo de lote
                   </label>
                   <select
                     value={unid.tipoBien}
