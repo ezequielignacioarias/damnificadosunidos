@@ -176,10 +176,24 @@ export async function POST(request: Request) {
 
     const { error } = await supabase.from('registros').insert(rowsToInsert);
     if (error) {
+      console.error('Supabase insert error:', {
+        code: error.code,
+        message: error.message,
+        details: error.details,
+        hint: error.hint,
+      });
+
       if (error.code === '23505') {
-        return NextResponse.json({ error: 'Este lote ya está registrado para esa localidad y desarrollo.' }, { status: 409 });
+        return NextResponse.json(
+          { error: 'Este lote ya está registrado para esa localidad y desarrollo.' },
+          { status: 409 }
+        );
       }
-      return NextResponse.json({ error: 'No pudimos guardar el registro. Intentá nuevamente.' }, { status: 500 });
+
+      return NextResponse.json(
+        { error: 'No pudimos guardar el registro. Intentá nuevamente.' },
+        { status: 500 }
+      );
     }
 
     return NextResponse.json({ success: true, message: 'Registro guardado con éxito.' });

@@ -86,7 +86,7 @@ interface Registro {
   lote?: string | null;
   manzana?: string | null;
   unidad?: string | null;
-  tipo_bien?: string;
+  tipo_lote?: string;
   tipoBien?: string;
   tipo_contrato?: string;
   tipoInstrumento?: string;
@@ -319,7 +319,7 @@ export default function Home() {
     'lote',
     'manzana',
     'problema',
-    'tipo_bien',
+    'tipo_lote',
     'tipo_contrato',
     'anio_compra',
     'forma_pago',
@@ -442,7 +442,7 @@ export default function Home() {
       lote: unidad.numeroLote.trim().replace(/\s+/g, ' '),
       manzana: unidad.manzana.trim().replace(/\s+/g, ' '),
       problema: unidad.problema,
-      tipo_bien: unidad.tipoBien,
+      tipo_lote: unidad.tipoBien,
       tipo_contrato: unidad.tipoInstrumento,
       anio_compra: unidad.anioCompra,
       forma_pago: unidad.formaPago,
@@ -534,7 +534,7 @@ export default function Home() {
       const celular = r.celular && /^\d+$/.test(r.celular) ? `\t${r.celular}` : r.celular;
       return [
         r.nombre, r.personas_afectadas_familia, celular, r.localidad, r.desarrollo, r.lote, r.manzana,
-        r.tipoBien || r.tipo_bien, r.tipoInstrumento || r.tipo_contrato, r.problema, r.anio_compra || r.anioCompra,
+        r.tipo_lote || r.tipoBien || r.tipo_bien, r.tipoInstrumento || r.tipo_contrato, r.problema, r.anio_compra || r.anioCompra,
         r.forma_pago || r.formaPago, r.estado_pago || r.estadoPago, r.entidad_operacion || r.entidadOperacion, r.intermediario, fecha
       ].map(celda).join(';');
     });

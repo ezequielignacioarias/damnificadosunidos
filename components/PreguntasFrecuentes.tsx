@@ -10,7 +10,7 @@ const FAQ_DATA = [
   },
   {
     q: '¿Qué pasa con mis datos personales?',
-    a: 'Los datos registrados se resguardan de forma confidencial en la base de datos bajo el amparo de la Ley 25.326 de Protección de Datos Personales. Se utilizan para fines estadísticos y de coordinación de la comunidad. Los datos de contacto no se publican.',
+    a: 'Los datos registrados se resguardan de forma confidencial en la base de datos bajo el amparo de la Ley 25.326 de Protección de Datos Personales. Se utilizan para fines estadísticos y de coordinación de la comunidad.',
   },
   {
     q: '¿Quiénes están organizando esta iniciativa?',

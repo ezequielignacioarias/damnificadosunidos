@@ -14,14 +14,14 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.damnificadosunidos.org"),
-  title: "Damnificados Unidos | Página Oficial",
+  title: "Damnificados Unidos",
   description:
     "Registro de compradores afectados por Grupo Roma.",
   icons: {
     icon: "/favicon.ico",
   },
   openGraph: {
-    title: "Damnificados Unidos | Página Oficial",
+    title: "Damnificados Unidos",
     description:
       "Registro de compradores afectados por Grupo Roma.",
     url: "https://www.damnificadosunidos.org",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Damnificados Unidos | Página Oficial",
+    title: "Damnificados Unidos",
     description:
       "Registro de compradores afectados por Grupo Roma.",
     images: ["https://www.damnificadosunidos.org/logo-damnificados-unidos.png"],
