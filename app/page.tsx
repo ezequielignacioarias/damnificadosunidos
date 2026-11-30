@@ -534,7 +534,7 @@ export default function Home() {
       const celular = r.celular && /^\d+$/.test(r.celular) ? `\t${r.celular}` : r.celular;
       return [
         r.nombre, r.personas_afectadas_familia, celular, r.localidad, r.desarrollo, r.lote, r.manzana,
-        r.tipo_lote || r.tipoBien || r.tipo_bien, r.tipoInstrumento || r.tipo_contrato, r.problema, r.anio_compra || r.anioCompra,
+        r.tipo_lote || r.tipoBien, r.tipoInstrumento || r.tipo_contrato, r.problema, r.anio_compra || r.anioCompra,
         r.forma_pago || r.formaPago, r.estado_pago || r.estadoPago, r.entidad_operacion || r.entidadOperacion, r.intermediario, fecha
       ].map(celda).join(';');
     });
