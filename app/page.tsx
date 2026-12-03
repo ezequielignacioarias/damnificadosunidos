@@ -505,7 +505,7 @@ export default function Home() {
 
   const totalRegistros = estadisticas.personas_registradas;
   const metaObjetivo = (Math.floor(totalRegistros / 50) + 1) * 50;
-  const tituloMeta = totalRegistros < 50 ? 'Objetivo inicial' : 'Objetivo actual';
+  const tituloMeta = totalRegistros < 50 ? 'Objetivo inicial' : 'Objetivo';
   const porcentajeMeta = Math.min(100, Math.round((totalRegistros / metaObjetivo) * 100));
   const cantidadBarrios = estadisticas.barrios_afectados;
 

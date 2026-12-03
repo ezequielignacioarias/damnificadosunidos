@@ -86,8 +86,8 @@ export default function EstadisticasPublicas({
               </>
             ) : (
               <>
-                Ya alcanzamos {Math.floor(totalRegistros / 50) * 50} lotes registrados.
-                El objetivo actual es llegar a {metaObjetivo} para seguir dimensionando el impacto real de esta problemática.
+                Ya superamos los {Math.floor(totalRegistros / 50) * 50} registros oficiales.
+                El objetivo actual es llegar a {metaObjetivo} para poder visualizar el impacto real en la región.
                 <br />
                 <span className="mt-2 inline-block">
                   ¡Compartí la página con otros vecinos afectados!
